@@ -1,0 +1,49 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+.env
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Операционная система
+.DS_Store
+Thumbs.db
+
+# База данных SQLite (если используется для тестирования)
+*.db
+*.sqlite
+*.sqlite3
+
+# Логи
+*.log
+
+# Папка с материалами урока
+LESSON/
